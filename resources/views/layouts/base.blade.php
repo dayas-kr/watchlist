@@ -33,7 +33,7 @@
 
 <body class="antialiased bg-(--background) text-(--foreground)">
     <!-- Page Content -->
-    <div class="min-h-screen">{{ $slot }}</div>
+    <div class="min-h-screen flex flex-col">{{ $slot }}</div>
 
     <!-- Extra scripts -->
     @stack('scripts')
